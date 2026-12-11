@@ -1,0 +1,8 @@
+{
+  "name": "github-actions-practice",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "build": "node --check src/calculator.js"
+  }
+}
